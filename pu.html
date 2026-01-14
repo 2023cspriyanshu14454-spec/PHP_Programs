@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admission Enquiry</title>
+</head>
+<body>
+    <div style="background-color: yellow; height: 800; width: 600px; padding: 20px; border-radius: 20px; margin: auto;">
+        <h3>Admission Enquiry 2025 - 26</h3>
+        <form action="pu.php" method="post">
+
+            <input type="text" placeholder="Enter Name *" name="nam" required><br><br>
+
+            <input type="email" placeholder="Enter Email Address" name="mail" required><br><br>
+
+            <select name="country_code">
+                <option value="+91">+91</option>
+            </select>
+            <input type="text" placeholder="Preferably WhatsApp Number" name="phone" size="30" required><br><br>
+
+            <input type="text" placeholder="Enter OTP" name="otp" required><br><br>
+
+            <select id="city" name="city" required>
+                <option value="">Select City</option>
+                <option value="Jaipur">Jaipur</option>
+                <option value="Jodhpur">Jodhpur</option>
+                <option value="Delhi">Delhi</option>
+                <option value="Kota">Kota</option>
+            </select><br><br>
+
+            <select name="apply_for" required>
+                <option value="">Applying For</option>
+                <option value="Undergraduate">Undergraduate</option>
+                <option value="Postgraduate">Postgraduate</option>
+            </select><br><br>
+
+             <select name="program" required>
+                <option value="">Select Program</option>
+                <option value="B.Tech">B.Tech</option>
+                <option value="BCA">BCA</option>
+                <option value="MCA">MCA</option>
+                <option value="MBA">MBA</option>
+            </select><br><br>
+
+            <select name="specialization" required>
+                <option value="">Select Specialization</option>
+                <option value="AIML">AIML</option>
+                <option value="Cyber">Cyber</option>
+                <option value="Data Science">Data Science</option>
+                <option value="Cloud">Cloud</option>
+                <option value="IOT">IOT</option>
+            </select><br><br>
+
+            <input type="checkbox" name="agreement" required>
+            I agree to receive information from Poornima University. <br><br>
+
+            <input type="submit" value="Submit">
+        </form>
+    </div>
+</body>
+</html>
